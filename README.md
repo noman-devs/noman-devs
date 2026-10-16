@@ -60,14 +60,6 @@ I help businesses transform ideas into production-ready digital products and sca
 
 ---
 
-### 📊 GitHub Activity
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=noman-devs&show_icons=true&theme=radical&hide_border=true" alt="Noman's GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=noman-devs&layout=compact&theme=radical&hide_border=true" alt="Top Languages" />
-</div>
-
----
-
 ### 📬 Let's Connect & Build Something Great!
 <div align="center">
   <p>Feel free to reach out for project inquiries, remote opportunities, or IT consultations:</p>

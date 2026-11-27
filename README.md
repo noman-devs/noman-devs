@@ -66,7 +66,7 @@ I help businesses transform ideas into production-ready digital products and sca
   <p>
     <b>WhatsApp:</b> <a href="https://wa.me/8801990842044">+880 1990-842044</a> &nbsp;|&nbsp;
     <b>Email (Personal):</b> <a href="mailto:alnomanulhoque@gmail.com">alnomanulhoque@gmail.com</a> &nbsp;|&nbsp;
-    <b>Email (Corporate):</b> <a href="mailto:bk.it@nmohammadgroup.com">bk.it@nmohammadgroup.com</a>
+    <b>Email (Corporate):</b> <a href="mailto:bk.it@nmohammadgroup.com">noman.it@nmohammadgroup.com</a>
   </p>
   <p>
     <a href="https://www.linkedin.com/in/al-nomanul-hoque/" target="_blank">LinkedIn Profile</a> &nbsp;•&nbsp;
